@@ -1,0 +1,46 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "/home/papyrus51/Projet Sylvain/Developpement/usb_key_wifi_Gotek/build/CMakeFiles/picotoolBuild"
+		},
+		{
+			"file" : "/home/papyrus51/Projet Sylvain/Developpement/usb_key_wifi_Gotek/build/CMakeFiles/picotoolBuild.rule"
+		},
+		{
+			"file" : "/home/papyrus51/Projet Sylvain/Developpement/usb_key_wifi_Gotek/build/CMakeFiles/picotoolBuild-complete.rule"
+		},
+		{
+			"file" : "/home/papyrus51/Projet Sylvain/Developpement/usb_key_wifi_Gotek/build/picotool/src/picotoolBuild-stamp/picotoolBuild-build.rule"
+		},
+		{
+			"file" : "/home/papyrus51/Projet Sylvain/Developpement/usb_key_wifi_Gotek/build/picotool/src/picotoolBuild-stamp/picotoolBuild-configure.rule"
+		},
+		{
+			"file" : "/home/papyrus51/Projet Sylvain/Developpement/usb_key_wifi_Gotek/build/picotool/src/picotoolBuild-stamp/picotoolBuild-download.rule"
+		},
+		{
+			"file" : "/home/papyrus51/Projet Sylvain/Developpement/usb_key_wifi_Gotek/build/picotool/src/picotoolBuild-stamp/picotoolBuild-install.rule"
+		},
+		{
+			"file" : "/home/papyrus51/Projet Sylvain/Developpement/usb_key_wifi_Gotek/build/picotool/src/picotoolBuild-stamp/picotoolBuild-mkdir.rule"
+		},
+		{
+			"file" : "/home/papyrus51/Projet Sylvain/Developpement/usb_key_wifi_Gotek/build/picotool/src/picotoolBuild-stamp/picotoolBuild-patch.rule"
+		},
+		{
+			"file" : "/home/papyrus51/Projet Sylvain/Developpement/usb_key_wifi_Gotek/build/picotool/src/picotoolBuild-stamp/picotoolBuild-test.rule"
+		},
+		{
+			"file" : "/home/papyrus51/Projet Sylvain/Developpement/usb_key_wifi_Gotek/build/picotool/src/picotoolBuild-stamp/picotoolBuild-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"picotoolBuild"
+		],
+		"name" : "picotoolBuild"
+	}
+}

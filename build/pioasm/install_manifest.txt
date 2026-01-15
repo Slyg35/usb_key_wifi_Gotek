@@ -1,0 +1,5 @@
+/home/papyrus51/Projet Sylvain/Developpement/usb_key_wifi_Gotek/build/pioasm-install/pioasm/pioasm
+/home/papyrus51/Projet Sylvain/Developpement/usb_key_wifi_Gotek/build/pioasm-install/pioasm/pioasmTargets.cmake
+/home/papyrus51/Projet Sylvain/Developpement/usb_key_wifi_Gotek/build/pioasm-install/pioasm/pioasmTargets-release.cmake
+/home/papyrus51/Projet Sylvain/Developpement/usb_key_wifi_Gotek/build/pioasm-install/pioasm/pioasmConfig.cmake
+/home/papyrus51/Projet Sylvain/Developpement/usb_key_wifi_Gotek/build/pioasm-install/pioasm/pioasmConfigVersion.cmake

@@ -1,0 +1,15 @@
+# Ignorer le répertoire de build et fichiers générés
+/build/
+*.uf2
+*.elf
+*.bin
+
+# CMake files
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+
+# IDE / editors
+.vscode/
+*.swp
+.DS_Store
